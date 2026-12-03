@@ -1,0 +1,87 @@
+{
+  "reviewed": "02/12/2026",
+  "books": [
+    {
+      "id": "conciliacion-extrajudicial",
+      "title": "La conciliación extrajudicial",
+      "author": "Martín Pinedo Aubián (coord.)",
+      "publisher": "Gaceta Jurídica",
+      "seller": "Grupo Lex & Iuris",
+      "category": "Conciliación",
+      "price": 11000,
+      "isbn": "9786123331061",
+      "url": "https://grupolexiuris.com/producto/la-conciliacion-extrajudicial/",
+      "description": "Estudios sobre el marco peruano de la conciliación extrajudicial y los problemas que aparecen al aplicarlo.",
+      "coverUrl": "https://grupolexiuris.com/wp-content/uploads/2025/04/la-conciliacion-extrajudicial-estudios-a-proposito-de-los-27-anos-de-vigencia.png"
+    },
+    {
+      "id": "manual-conciliacion",
+      "title": "Manual de conciliación judicial y extrajudicial",
+      "author": "Guillermo Carlos Miranda Arosemena",
+      "publisher": "Instituto Pacífico",
+      "seller": "Grupo Lex & Iuris",
+      "category": "Conciliación",
+      "price": 13000,
+      "isbn": "9786123226442",
+      "url": "https://grupolexiuris.com/producto/manual-de-conciliacion-judicial-y-extrajudicial/",
+      "description": "Aportes de distintos autores sobre conciliación judicial y extrajudicial, con énfasis en las diferencias entre ambos recorridos.",
+      "coverUrl": "https://grupolexiuris.com/wp-content/uploads/2026/02/manual-de-conciliacion-judicial-y-extrajudicial-1.webp"
+    },
+    {
+      "id": "consumo-bancario",
+      "title": "Manual de derecho del consumo aplicado a los servicios bancarios",
+      "author": "Pierino Stucchi López Raygada, José Antonio Bezada Alencastre y Oscar Miguel García Tipismana",
+      "publisher": "Palestra",
+      "seller": "Palestra",
+      "category": "Protección al consumidor",
+      "price": 5500,
+      "url": "https://palestra.pe/editorial/catalogo/corporativo/manual-de-derecho-del-consumo-aplicado-a-los-servicios-bancarios/",
+      "description": "Una lectura complementaria para entender los derechos de los consumidores y cómo se aplican a los servicios bancarios.",
+      "coverUrl": "https://palestra.pe/wp-content/uploads/2026/11/9786123251673-300x424.jpg.webp"
+    }
+  ],
+  "professionals": [
+    {
+      "id": "martin-pinedo",
+      "name": "Martín Pinedo Aubián",
+      "initials": "MP",
+      "role": "Conciliación extrajudicial y formación",
+      "organization": "CONCILIUM XXI",
+      "experience": "Abogado por la Universidad Nacional Mayor de San Marcos. Su perfil público recoge su trayectoria en formación de conciliadores. Coordinó la obra La conciliación extrajudicial, publicada por Gaceta Jurídica.",
+      "linkedin": "https://pe.linkedin.com/in/mart%C3%ADn-pinedo-aubi%C3%A1n-47828b41",
+      "source": "https://isbn.bnp.gob.pe/catalogo.php/ajax/catalogo.php?mode=detalle&nt=149538",
+      "sourceLabel": "Consultar ficha bibliográfica",
+      "portraitUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwTYkx7P83sMDL482GfBHF-_kcAEE98UazU5bgYI1jXMafPQi0aws19eQrBgqHcKFLBm_F4PusBIiSYHb1aIJkQrEPkZSlcH7n0Xy2LqqGRFTjBl-MRTTNdlVCBBETuQ/s220/Martinpinedo.JPG",
+      "portraitSource": "https://pinedomartin.blogspot.com/",
+      "portraitCredit": "Blog de Martín Pinedo"
+    },
+    {
+      "id": "guillermo-miranda",
+      "name": "Guillermo Carlos Miranda Arosemena",
+      "initials": "GM",
+      "role": "Mediación y prevención de conflictos",
+      "organization": "ProDiálogo",
+      "experience": "Abogado, mediador y conciliador extrajudicial. ProDiálogo documenta su trabajo sobre mediación en empresas familiares y su experiencia en facilitación y arbitraje.",
+      "linkedin": "https://pe.linkedin.com/in/guillermo-carlos-miranda-arosemena-b0622329",
+      "source": "https://www.prodialogo.org.pe/sites/default/files/material/files/memoria_cmm.pdf#page=28",
+      "sourceLabel": "Consultar publicación de ProDiálogo",
+      "portraitUrl": "https://dialogoypaz.org/sites/default/files/styles/member_avatar/public/team-members/guille.jpg?itok=Lzm2hibb",
+      "portraitSource": "https://dialogoypaz.org/member/guillermo-miranda",
+      "portraitCredit": "Red Colaborativa de Diálogo y Paz"
+    },
+    {
+      "id": "eduardo-galicia",
+      "name": "Eduardo Galicia",
+      "initials": "EG",
+      "role": "Gestión de servicios de conciliación",
+      "organization": "Virtus Perú",
+      "experience": "Abogado formado en la Universidad de San Martín de Porres. Virtus Perú lo presenta como cofundador. Su perfil profesional menciona formación en conciliación extrajudicial en el Centro de Estudios en Justicia y Derechos Humanos.",
+      "linkedin": "https://pe.linkedin.com/in/eduardo-galicia-a77322179",
+      "source": "https://virtusperu.com/",
+      "sourceLabel": "Ver fotografía y perfil en Virtus Perú",
+      "portraitUrl": "https://virtusperu.com/uploads/virtus_dr2.png",
+      "portraitSource": "https://virtusperu.com/",
+      "portraitCredit": "Virtus Perú"
+    }
+  ]
+}

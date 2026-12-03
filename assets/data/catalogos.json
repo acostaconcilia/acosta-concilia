@@ -1,0 +1,540 @@
+{
+  "services": [
+    {
+      "id": "civil",
+      "name": "Conciliación civil",
+      "desc": "Encuentra alternativas para abordar desacuerdos sobre obligaciones, contratos y asuntos patrimoniales entre personas.",
+      "tags": [
+        "Deudas",
+        "Arrendamientos",
+        "Obligaciones de pago",
+        "Incumplimientos contractuales",
+        "Controversias patrimoniales"
+      ],
+      "example": "Dos personas acordaron la devolución de un préstamo y recuerdan fechas distintas. Ordenan los comprobantes y mensajes, precisan qué monto se discute y consideran un calendario de pago para llevar a evaluación.",
+      "docs": "Acuerdos o contratos, comprobantes y un resumen cronológico.",
+      "icon": "scales",
+      "alt": "Personas revisando documentos en una reunión"
+    },
+    {
+      "id": "comercial",
+      "name": "Conciliación comercial",
+      "desc": "Facilita el diálogo entre empresas, clientes, proveedores y emprendedores ante controversias comerciales.",
+      "tags": [
+        "Facturas pendientes",
+        "Acuerdos comerciales",
+        "Prestación de servicios",
+        "Proveedores y clientes",
+        "Obligaciones contractuales"
+      ],
+      "example": "Una empresa de muestra recibe un pedido parcial y su proveedora discrepa del saldo. Revisan la orden, los entregables y el saldo discutido, y delimitan qué parte del pedido podría completarse.",
+      "docs": "Orden de compra, cotizaciones, facturas, guías de entrega y comunicaciones de muestra.",
+      "icon": "briefcase",
+      "alt": "Personas conversando en una mesa de trabajo"
+    },
+    {
+      "id": "vecinal",
+      "name": "Conciliación vecinal",
+      "desc": "Promueve soluciones dialogadas para mejorar la convivencia y atender desacuerdos entre vecinos.",
+      "tags": [
+        "Uso de espacios comunes",
+        "Ruidos",
+        "Humedades",
+        "Reparaciones",
+        "Desacuerdos entre propietarios"
+      ],
+      "example": "Dos vecinos discrepan sobre filtraciones. Identifican cuándo aparecen, qué zonas están afectadas y si necesitan una revisión técnica del origen para conversar sobre medidas y responsabilidades.",
+      "docs": "Registro de fechas, descripción de espacios, reglamento interno y fotos de ejemplo.",
+      "icon": "neighborhood",
+      "alt": "Personas conversando alrededor de una mesa"
+    }
+  ],
+  "conflicts": [
+    {
+      "id": "deuda",
+      "name": "Deudas pendientes",
+      "category": "civil",
+      "keywords": [
+        "prestamo",
+        "dinero",
+        "pago",
+        "pagar",
+        "deuda",
+        "cuotas",
+        "saldo",
+        "pagaré"
+      ],
+      "docs": "Acuerdo de muestra, comprobantes y fechas de pago.",
+      "description": "Organiza los antecedentes de un desacuerdo sobre deudas pendientes.",
+      "route": "servicios/civil.html",
+      "notice": "La categoría es orientativa y requiere evaluación profesional.",
+      "audiences": [
+        "persona"
+      ]
+    },
+    {
+      "id": "alquiler",
+      "name": "Alquileres",
+      "category": "civil",
+      "keywords": [
+        "alquiler",
+        "arrendamiento",
+        "inquilino",
+        "garantia",
+        "vivienda",
+        "renta",
+        "desalojo",
+        "arrendador"
+      ],
+      "docs": "Contrato de arrendamiento y comprobantes de ejemplo.",
+      "description": "Organiza los antecedentes de un desacuerdo sobre alquileres.",
+      "route": "servicios/civil.html",
+      "notice": "La categoría es orientativa y requiere evaluación profesional.",
+      "audiences": [
+        "persona"
+      ]
+    },
+    {
+      "id": "contrato",
+      "name": "Incumplimiento de contratos",
+      "category": "civil",
+      "keywords": [
+        "contrato",
+        "retraso",
+        "incumplimiento",
+        "obligacion",
+        "compromiso",
+        "contrato",
+        "civil"
+      ],
+      "docs": "Contrato, entregables y comunicaciones ficticias.",
+      "description": "Organiza los antecedentes de un desacuerdo sobre incumplimiento de contratos.",
+      "route": "servicios/civil.html",
+      "notice": "La categoría es orientativa y requiere evaluación profesional.",
+      "audiences": [
+        "persona"
+      ]
+    },
+    {
+      "id": "patrimonio",
+      "name": "Controversias patrimoniales",
+      "category": "civil",
+      "keywords": [
+        "patrimonio",
+        "bienes",
+        "propiedad",
+        "indemnizacion"
+      ],
+      "docs": "Listado de bienes y antecedentes de muestra.",
+      "description": "Organiza los antecedentes de un desacuerdo sobre controversias patrimoniales.",
+      "route": "servicios/civil.html",
+      "notice": "La categoría es orientativa y requiere evaluación profesional.",
+      "audiences": [
+        "persona"
+      ]
+    },
+    {
+      "id": "factura",
+      "name": "Facturas impagadas",
+      "category": "comercial",
+      "keywords": [
+        "factura",
+        "facturas",
+        "impago",
+        "mora",
+        "recibo",
+        "empresa",
+        "factura",
+        "vencida"
+      ],
+      "docs": "Facturas, orden de compra y constancia de entrega de ejemplo.",
+      "description": "Organiza los antecedentes de un desacuerdo sobre facturas impagadas.",
+      "route": "servicios/comercial.html",
+      "notice": "La categoría es orientativa y requiere evaluación profesional.",
+      "audiences": [
+        "empresa",
+        "persona"
+      ]
+    },
+    {
+      "id": "proveedor",
+      "name": "Problemas con proveedores",
+      "category": "comercial",
+      "keywords": [
+        "proveedor",
+        "proveedores",
+        "cliente",
+        "clientes",
+        "mercaderia",
+        "pedido",
+        "suministro",
+        "entrega"
+      ],
+      "docs": "Orden de compra, cotización y registro de entrega de ejemplo.",
+      "description": "Organiza los antecedentes de un desacuerdo sobre problemas con proveedores.",
+      "route": "servicios/comercial.html",
+      "notice": "La categoría es orientativa y requiere evaluación profesional.",
+      "audiences": [
+        "empresa",
+        "persona"
+      ]
+    },
+    {
+      "id": "prestacion",
+      "name": "Prestación de servicios",
+      "category": "comercial",
+      "keywords": [
+        "servicio",
+        "presupuesto",
+        "entregable",
+        "reclamacion",
+        "calidad",
+        "alcance",
+        "trabajo",
+        "emprendimiento"
+      ],
+      "docs": "Propuesta aceptada, hitos y registro de entregables ficticios.",
+      "description": "Organiza los antecedentes de un desacuerdo sobre prestación de servicios.",
+      "route": "servicios/comercial.html",
+      "notice": "La categoría es orientativa y requiere evaluación profesional.",
+      "audiences": [
+        "empresa",
+        "persona"
+      ]
+    },
+    {
+      "id": "convivencia",
+      "name": "Conflictos entre vecinos",
+      "category": "vecinal",
+      "keywords": [
+        "vecino",
+        "vecinos",
+        "ruido",
+        "ruidos",
+        "bulla",
+        "convivencia",
+        "fiesta",
+        "mascota"
+      ],
+      "docs": "Registro de horarios y reglas de convivencia de ejemplo.",
+      "description": "Organiza los antecedentes de un desacuerdo sobre conflictos entre vecinos.",
+      "route": "servicios/vecinal.html",
+      "notice": "La categoría es orientativa y requiere evaluación profesional.",
+      "audiences": [
+        "persona"
+      ]
+    },
+    {
+      "id": "humedad",
+      "name": "Humedades y reparaciones",
+      "category": "vecinal",
+      "keywords": [
+        "humedad",
+        "agua",
+        "filtracion",
+        "fuga",
+        "gotera",
+        "reparacion",
+        "humedad"
+      ],
+      "docs": "Cronología, fotos y revisión técnica ficticias.",
+      "description": "Organiza los antecedentes de un desacuerdo sobre humedades y reparaciones.",
+      "route": "servicios/vecinal.html",
+      "notice": "La categoría es orientativa y requiere evaluación profesional.",
+      "audiences": [
+        "persona"
+      ]
+    },
+    {
+      "id": "comunes",
+      "name": "Espacios comunes",
+      "category": "vecinal",
+      "keywords": [
+        "estacionamiento",
+        "garaje",
+        "pasadizo",
+        "condominio",
+        "propietarios",
+        "junta",
+        "zonas",
+        "comunes"
+      ],
+      "docs": "Reglamento, acuerdos de junta y fotos de muestra.",
+      "description": "Organiza los antecedentes de un desacuerdo sobre espacios comunes.",
+      "route": "servicios/vecinal.html",
+      "notice": "La categoría es orientativa y requiere evaluación profesional.",
+      "audiences": [
+        "persona"
+      ]
+    }
+  ],
+  "plans": [
+    {
+      "id": "gratuito",
+      "name": "Gratuito",
+      "price": 0,
+      "label": "Orientación inicial",
+      "features": [
+        "Conversación guiada con Aco",
+        "Clasificación preliminar",
+        "Guías de consulta",
+        "Solicitud de muestra"
+      ]
+    },
+    {
+      "id": "esencial",
+      "name": "Esencial",
+      "price": 9900,
+      "label": "Primeros pasos del expediente",
+      "features": [
+        "Incluye Gratuito",
+        "Gestión básica de documentos",
+        "Seguimiento del expediente",
+        "Coordinación inicial"
+      ]
+    },
+    {
+      "id": "integral",
+      "name": "Integral",
+      "price": 19900,
+      "label": "Opción integral",
+      "features": [
+        "Incluye Esencial",
+        "Preparación de audiencia",
+        "Gestión documental ampliada",
+        "Avisos y seguimiento"
+      ]
+    },
+    {
+      "id": "premium",
+      "name": "Premium",
+      "price": 34900,
+      "label": "Seguimiento ampliado",
+      "features": [
+        "Incluye Integral",
+        "Herramientas avanzadas de gestión",
+        "Coordinación ampliada",
+        "Atención según condiciones"
+      ]
+    },
+    {
+      "id": "empresarial",
+      "name": "Empresarial",
+      "price": null,
+      "label": "Cotización personalizada",
+      "features": [
+        "Portal empresarial",
+        "Solicitudes y usuarios",
+        "Historial y reportes",
+        "Condiciones personalizadas"
+      ]
+    }
+  ],
+  "profiles": [
+    {
+      "id": "lia",
+      "name": "Lía Campos",
+      "initials": "LC",
+      "category": "civil",
+      "region": "Lima",
+      "availability": "Próxima semana",
+      "bio": "Organización de acuerdos, pagos y arrendamientos entre personas.",
+      "mode": "Virtual"
+    },
+    {
+      "id": "mateo",
+      "name": "Mateo León",
+      "initials": "ML",
+      "category": "comercial",
+      "region": "Arequipa",
+      "availability": "Esta semana",
+      "bio": "Gestión de diferencias en contratos, entregas y servicios comerciales.",
+      "mode": "Virtual"
+    },
+    {
+      "id": "renata",
+      "name": "Renata Silva",
+      "initials": "RS",
+      "category": "vecinal",
+      "region": "Cusco",
+      "availability": "Esta semana",
+      "bio": "Conversaciones sobre convivencia, uso de espacios comunes y reparaciones.",
+      "mode": "Virtual"
+    },
+    {
+      "id": "elias",
+      "name": "Elías Prado",
+      "initials": "EP",
+      "category": "civil",
+      "region": "Lima",
+      "availability": "Próxima semana",
+      "bio": "Orden de antecedentes para desacuerdos sobre obligaciones patrimoniales.",
+      "mode": "Híbrida"
+    }
+  ],
+  "books": [
+    {
+      "id": "dialogo",
+      "name": "Herramientas para el diálogo",
+      "author": "Camila Ríos (ficticia)",
+      "category": "Resolución de conflictos",
+      "format": "Digital",
+      "price": 2900,
+      "tone": "blue",
+      "description": "Guía de ejercicios con ejemplos sobre intereses, escucha y opciones.",
+      "availability": "Disponible",
+      "publisher": "Colección demostrativa Acosta Concilia"
+    },
+    {
+      "id": "contratos",
+      "name": "Contratos en la práctica",
+      "author": "Álvaro Nieto (ficticio)",
+      "category": "Contratos",
+      "format": "Impreso",
+      "price": 5800,
+      "tone": "navy",
+      "description": "Organización de cláusulas, hitos y comprobantes en contratos de ejemplo.",
+      "availability": "Disponible",
+      "publisher": "Colección demostrativa Acosta Concilia"
+    },
+    {
+      "id": "convivencia",
+      "name": "Convivencia y acuerdos",
+      "author": "Lucía Rojas (ficticia)",
+      "category": "Convivencia vecinal",
+      "format": "Digital",
+      "price": 3900,
+      "tone": "purple",
+      "description": "Modelos educativos de conversación y seguimiento para juntas vecinales.",
+      "availability": "Disponible",
+      "publisher": "Colección demostrativa Acosta Concilia"
+    },
+    {
+      "id": "archivo",
+      "name": "Expediente en orden",
+      "author": "Elena Díaz (ficticia)",
+      "category": "Conciliación extrajudicial",
+      "format": "Impreso",
+      "price": 6700,
+      "tone": "blue",
+      "description": "Buenas prácticas para clasificar documentos y registrar versiones.",
+      "availability": "Agotado",
+      "publisher": "Colección demostrativa Acosta Concilia"
+    }
+  ],
+  "norm": [
+    [
+      "Ley N.° 26872",
+      "Conciliación",
+      "Organiza el marco de la conciliación extrajudicial en el Perú.",
+      "https://www.leyes.congreso.gob.pe/DetLeyNume_1p.aspx?xNorma=6&xNumero=26872&xTipoNorma=0"
+    ],
+    [
+      "Ley N.° 31165",
+      "Medios electrónicos",
+      "Modifica la Ley de Conciliación e incorpora audiencias por medios electrónicos bajo condiciones.",
+      "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31165-LEY.pdf"
+    ],
+    [
+      "D. S. N.° 017-2021-JUS",
+      "Reglamento de conciliación",
+      "Aprueba el texto único ordenado del reglamento de la Ley de Conciliación.",
+      "https://www.gob.pe/institucion/minjus/normas-legales/2518702-017-2021-jus"
+    ],
+    [
+      "Ley N.° 29733",
+      "Datos personales",
+      "Marco de protección de datos personales en el Perú.",
+      "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29733.pdf"
+    ],
+    [
+      "D. S. N.° 016-2024-JUS",
+      "Reglamento de datos personales",
+      "Detalla las obligaciones y procedimientos de protección de datos personales.",
+      "https://www.gob.pe/institucion/anpd/normas-legales/6554453-16-2024-jus"
+    ],
+    [
+      "Ley N.° 29571",
+      "Protección al consumidor",
+      "Código de Protección y Defensa del Consumidor.",
+      "https://www.gob.pe/institucion/indecopi/normas-legales/3462038-ley-29571"
+    ],
+    [
+      "Ley N.° 32495",
+      "Libro de Reclamaciones",
+      "Modifica el Código respecto de plataformas digitales de comercio electrónico.",
+      "https://leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/32495-TXM.pdf"
+    ],
+    [
+      "Ley N.° 27269",
+      "Firma y certificados digitales",
+      "Marco de firmas y certificados digitales, sujeto a la normativa complementaria aplicable.",
+      "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27269.pdf"
+    ],
+    [
+      "D. Leg. N.° 822",
+      "Derecho de autor",
+      "Marco de protección de las obras y reglas de uso.",
+      "https://www.leyes.congreso.gob.pe/DetLeyNume_1p.aspx?xNorma=3&xNumero=822&xTipoNorma=3"
+    ]
+  ],
+  "contact": {
+    "email": null,
+    "phone": null,
+    "whatsapp": null,
+    "social": null,
+    "hours": null,
+    "address": null
+  },
+  "coupons": [
+    {
+      "code": "ACOSTADEMO",
+      "type": "percentage",
+      "value": 10,
+      "starts": "2026-01-01",
+      "ends": "2035-12-31",
+      "applies": [
+        "esencial",
+        "integral",
+        "premium",
+        "libros"
+      ],
+      "limit": 10,
+      "active": true
+    }
+  ],
+  "stages": [
+    "Solicitud iniciada",
+    "Información registrada",
+    "Pendiente de revisión profesional",
+    "Solicitud evaluada",
+    "Cotización presentada",
+    "Plan confirmado",
+    "Documentación en revisión",
+    "Invitación en preparación",
+    "Invitación gestionada",
+    "Audiencia programada",
+    "Audiencia en desarrollo",
+    "Resultado en revisión",
+    "Expediente concluido"
+  ],
+  "alternateStages": [
+    "Solicitud observada",
+    "Información pendiente",
+    "Derivado a otro servicio",
+    "Reprogramado",
+    "Cancelado",
+    "Cerrado sin acuerdo"
+  ],
+  "documents": [
+    "Resumen de solicitud",
+    "Ficha de conflicto",
+    "Constancia de reserva simulada",
+    "Cotización",
+    "Invitación demostrativa",
+    "Resumen de sesión",
+    "Borrador de propuesta de acuerdo",
+    "Historial de expediente"
+  ],
+  "shipping": null
+}
